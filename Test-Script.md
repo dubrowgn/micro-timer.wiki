@@ -1,4 +1,4 @@
-## 1 - normal case
+## 1 - normal
 
 1. press 1
 1. press start
@@ -10,7 +10,7 @@
    1. timer disappears
    1. vibration stops
 
-## 2 - minimized case
+## 2 - minimized
 
 1. press 3
 1. press start
@@ -27,7 +27,7 @@
    1. timer disappears
    1. vibration stops
 
-## 3 - closed case
+## 3 - closed
 
 1. press 3
 1. press start
@@ -43,7 +43,7 @@
    1. timer disappears
    1. vibration stops
 
-## 4 - sleep (screen off) case
+## 4 - sleep (screen off)
 
 1. press 3
 1. press start
@@ -57,7 +57,7 @@
    1. timer disappears
    1. vibration stops
 
-## 5 - expired sleep (screen off) case
+## 5 - expired sleep (screen off)
 
 1. press 1
 1. press start
@@ -76,7 +76,7 @@
    1. timer disappears
    1. vibration stops
 
-## 6 - close + sleep (screen off) case
+## 6 - close + sleep (screen off)
 
 1. press 3
 1. press start
@@ -91,4 +91,4 @@
    1. timer disappears
    1. vibration stops
 
-## ? - doze case
+## ? - doze
