@@ -35,3 +35,6 @@
 1. notice:
    1. timer disappears
    1. vibration stops
+
+## ? - sleep (screen off) case
+## ? - doze case
