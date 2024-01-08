@@ -91,4 +91,14 @@
    1. timer disappears
    1. vibration stops
 
+## 7 - pause + sleep (screen off)
+
+1. press 3
+1. press start
+1. press pause
+1. sleep device (e.g. press power button)
+1. wait at least 3 seconds
+1. notice:
+   1. alarm does not go off
+
 ## ? - doze
