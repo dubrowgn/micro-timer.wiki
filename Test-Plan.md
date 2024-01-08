@@ -17,11 +17,11 @@
 1. minimize app (e.g. press home button)
 1. notice:
    1. standard notification
+   1. vibration starts
 1. select notification
 1. notice:
    1. app opens
    1. timer expires and turns red
-   1. vibration starts
 1. press trash
 1. notice:
    1. timer disappears
@@ -34,10 +34,11 @@
 1. close app (e.g. swipe from recent apps)
 1. notice:
    1. standard notification
+   1. vibration starts
 1. select notification
 1. notice:
+   1. app opens
    1. timer expires and turns red
-   1. vibration starts
 1. press trash
 1. notice:
    1. timer disappears
