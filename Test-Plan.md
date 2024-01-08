@@ -97,7 +97,7 @@
 1. press start
 1. press pause
 1. sleep device (e.g. press power button)
-1. wait at least 3 seconds
+1. wait at least 10 seconds
 1. notice:
    1. alarm does not go off
 
